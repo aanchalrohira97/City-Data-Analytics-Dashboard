@@ -16,6 +16,10 @@ I also explicitly chose not to build a free-form chat interface over the data â€
 
 ## What Was Built
 
+### Demo
+
+<img width="1493" height="827" alt="Screenshot 2026-06-04 at 11 59 36â€¯PM" src="https://github.com/user-attachments/assets/91b80398-df3c-4796-b4fe-a7eb2f90c5a5" />
+
 ### Architecture
 
 ```
